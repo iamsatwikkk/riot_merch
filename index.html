@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIOT GEAR — Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo">
+        <span class="logo-box">RG</span>
+        <span class="logo-text">RIOT<span class="logo-accent">GEAR</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#" class="active">STORE</a></li>
+        <li><a href="#">COLLECTIONS</a></li>
+        <li><a href="#">REVIEWS</a></li>
+        <li><a href="#">LOOKBOOK</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <button class="nav-btn">SIGN IN</button>
+      <div class="cart-icon">
+        <span>🛒</span>
+        <span class="cart-count">2</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-text">DROP 01</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">// NEW DROP — SEASON 01</p>
+      <h1 class="hero-title">TACTICAL<br /><span class="hero-accent">STREET</span><br />JACKET</h1>
+      <p class="hero-sub">Engineered for the field. Built for the streets.<br/>Water-resistant shell. Urban aggressive silhouette.</p>
+      <div class="hero-cta">
+        <button class="btn-primary" id="heroShopBtn">SHOP NOW</button>
+        <button class="btn-ghost" id="heroReviewBtn">READ REVIEWS</button>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-img-wrap">
+        <div class="hero-img-placeholder">
+          <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg" class="jacket-svg">
+            <!-- Jacket body -->
+            <path d="M60 100 L30 160 L30 320 L270 320 L270 160 L240 100" fill="#1a1a2e" stroke="#ff4655" stroke-width="2"/>
+            <!-- Left sleeve -->
+            <path d="M60 100 L20 110 L10 220 L55 230 L70 160" fill="#16213e" stroke="#ff4655" stroke-width="2"/>
+            <!-- Right sleeve -->
+            <path d="M240 100 L280 110 L290 220 L245 230 L230 160" fill="#16213e" stroke="#ff4655" stroke-width="2"/>
+            <!-- Collar -->
+            <path d="M120 100 L100 60 L150 75 L200 60 L180 100" fill="#0f3460" stroke="#ff4655" stroke-width="2"/>
+            <!-- Center zip -->
+            <line x1="150" y1="100" x2="150" y2="320" stroke="#ff4655" stroke-width="3"/>
+            <!-- Chest pockets -->
+            <rect x="90" y="150" width="50" height="40" rx="2" fill="none" stroke="#ff4655" stroke-width="1.5"/>
+            <rect x="160" y="150" width="50" height="40" rx="2" fill="none" stroke="#ff4655" stroke-width="1.5"/>
+            <!-- Tactical patch -->
+            <rect x="165" y="155" width="40" height="14" rx="1" fill="#ff4655" opacity="0.8"/>
+            <text x="185" y="165" text-anchor="middle" font-size="7" fill="white" font-family="Bebas Neue">RIOT</text>
+            <!-- Lower pockets -->
+            <rect x="70" y="230" width="70" height="50" rx="3" fill="none" stroke="#ff4655" stroke-width="1.5"/>
+            <rect x="160" y="230" width="70" height="50" rx="3" fill="none" stroke="#ff4655" stroke-width="1.5"/>
+            <!-- Arm stripe -->
+            <line x1="15" y1="170" x2="55" y2="165" stroke="#ff4655" stroke-width="4"/>
+            <line x1="285" y1="170" x2="245" y2="165" stroke="#ff4655" stroke-width="4"/>
+          </svg>
+        </div>
+        <div class="hero-badge">NEW</div>
+      </div>
+      <div class="hero-price-bar">
+        <span class="price-label">STARTING AT</span>
+        <span class="price-val">$129<span class="price-cents">.99</span></span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">SCROLL ↓</div>
+  </section>
+
+  <!-- PRODUCT DETAIL -->
+  <section class="product-section" id="productSection">
+    <div class="section-header">
+      <span class="section-tag">// FEATURED ITEM</span>
+      <h2 class="section-title">PRODUCT OVERVIEW</h2>
+    </div>
+
+    <div class="product-detail">
+      <!-- Left: Gallery -->
+      <div class="product-gallery">
+        <div class="gallery-main" id="galleryMain">
+          <svg viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" class="jacket-svg-large">
+            <defs>
+              <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#1a1a2e"/>
+                <stop offset="100%" style="stop-color:#0d0d1a"/>
+              </linearGradient>
+            </defs>
+            <path d="M80 120 L40 200 L40 400 L360 400 L360 200 L320 120" fill="url(#g1)" stroke="#ff4655" stroke-width="2.5"/>
+            <path d="M80 120 L20 140 L5 280 L65 295 L90 200" fill="#16213e" stroke="#ff4655" stroke-width="2.5"/>
+            <path d="M320 120 L380 140 L395 280 L335 295 L310 200" fill="#16213e" stroke="#ff4655" stroke-width="2.5"/>
+            <path d="M155 120 L130 70 L200 90 L270 70 L245 120" fill="#0f3460" stroke="#ff4655" stroke-width="2.5"/>
+            <line x1="200" y1="120" x2="200" y2="400" stroke="#ff4655" stroke-width="3.5"/>
+            <rect x="110" y="180" width="65" height="50" rx="3" fill="none" stroke="#ff4655" stroke-width="2"/>
+            <rect x="225" y="180" width="65" height="50" rx="3" fill="none" stroke="#ff4655" stroke-width="2"/>
+            <rect x="228" y="185" width="58" height="18" rx="2" fill="#ff4655" opacity="0.9"/>
+            <text x="257" y="197" text-anchor="middle" font-size="9" fill="white" font-family="Bebas Neue" letter-spacing="1">RIOT GEAR</text>
+            <rect x="90" y="285" width="85" height="65" rx="3" fill="none" stroke="#ff4655" stroke-width="2"/>
+            <rect x="225" y="285" width="85" height="65" rx="3" fill="none" stroke="#ff4655" stroke-width="2"/>
+            <line x1="10" y1="210" x2="62" y2="200" stroke="#ff4655" stroke-width="5"/>
+            <line x1="390" y1="210" x2="338" y2="200" stroke="#ff4655" stroke-width="5"/>
+            <!-- cuff detail -->
+            <ellipse cx="37" cy="290" rx="18" ry="8" fill="none" stroke="#ff4655" stroke-width="1.5"/>
+            <ellipse cx="363" cy="290" rx="18" ry="8" fill="none" stroke="#ff4655" stroke-width="1.5"/>
+          </svg>
+          <div class="gallery-overlay-text">RG-01 ALPHA</div>
+        </div>
+        <div class="gallery-thumbs">
+          <div class="thumb active" data-view="front">FRONT</div>
+          <div class="thumb" data-view="back">BACK</div>
+          <div class="thumb" data-view="detail">DETAIL</div>
+          <div class="thumb" data-view="worn">WORN</div>
+        </div>
+      </div>
+
+      <!-- Right: Info -->
+      <div class="product-info">
+        <div class="product-meta">
+          <span class="product-tag">OUTERWEAR</span>
+          <span class="product-sku">SKU: RG-JKT-001</span>
+        </div>
+        <h2 class="product-name">TACTICAL STREET JACKET</h2>
+        <p class="product-subtitle">Alpha Series — Limited Run</p>
+
+        <div class="rating-row">
+          <div class="stars">★★★★<span class="star-empty">★</span></div>
+          <span class="rating-num">4.2</span>
+          <span class="rating-count">(138 reviews)</span>
+          <a href="#reviews" class="rating-link">See all →</a>
+        </div>
+
+        <div class="price-block">
+          <span class="price-main">$129.99</span>
+          <span class="price-old">$179.99</span>
+          <span class="price-badge">28% OFF</span>
+        </div>
+
+        <div class="product-desc">
+          <p>Designed for operators who move between the digital and physical world. The Tactical Street Jacket blends urban aesthetics with functional gear design — deep cargo pockets, reinforced elbows, hidden inner zipper compartments.</p>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-item"><span class="spec-label">MATERIAL</span><span class="spec-val">87% Nylon / 13% Spandex</span></div>
+          <div class="spec-item"><span class="spec-label">WATER RESIST</span><span class="spec-val">DWR Coated</span></div>
+          <div class="spec-item"><span class="spec-label">FIT</span><span class="spec-val">Relaxed / Tactical</span></div>
+          <div class="spec-item"><span class="spec-label">ORIGIN</span><span class="spec-val">Designed in Los Angeles</span></div>
+        </div>
+
+        <div class="size-block">
+          <div class="size-label-row">
+            <span>SELECT SIZE</span>
+            <a href="#" class="size-guide">Size Guide</a>
+          </div>
+          <div class="sizes" id="sizeGroup">
+            <button class="size-btn">XS</button>
+            <button class="size-btn active">S</button>
+            <button class="size-btn">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+            <button class="size-btn out">XXL</button>
+          </div>
+        </div>
+
+        <div class="color-block">
+          <span class="size-label-row">COLOR: <strong id="colorName">VOID BLACK</strong></span>
+          <div class="colors" id="colorGroup">
+            <div class="color-swatch active" data-name="VOID BLACK" style="background:#111111;" title="Void Black"></div>
+            <div class="color-swatch" data-name="RIOT RED" style="background:#8b0000;" title="Riot Red"></div>
+            <div class="color-swatch" data-name="STEEL GRAY" style="background:#4a4a5a;" title="Steel Gray"></div>
+            <div class="color-swatch" data-name="OPS GREEN" style="background:#2a3d2a;" title="Ops Green"></div>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button class="btn-primary btn-large" id="addCartBtn">ADD TO CART</button>
+          <button class="btn-wishlist" id="wishBtn" title="Add to Wishlist">♡</button>
+        </div>
+        <p class="stock-note" id="stockNote">⚡ Only 7 left in stock</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews-section" id="reviews">
+    <div class="section-header">
+      <span class="section-tag">// COMMUNITY FEEDBACK</span>
+      <h2 class="section-title">PLAYER REVIEWS</h2>
+    </div>
+
+    <div class="review-summary">
+      <div class="summary-score">
+        <span class="big-score">4.2</span>
+        <div class="big-stars">★★★★<span class="star-empty">★</span></div>
+        <span class="total-reviews">138 Reviews</span>
+      </div>
+      <div class="summary-bars">
+        <div class="bar-row"><span>5★</span><div class="bar-track"><div class="bar-fill" style="width:52%"></div></div><span>52%</span></div>
+        <div class="bar-row"><span>4★</span><div class="bar-track"><div class="bar-fill" style="width:28%"></div></div><span>28%</span></div>
+        <div class="bar-row"><span>3★</span><div class="bar-track"><div class="bar-fill" style="width:12%"></div></div><span>12%</span></div>
+        <div class="bar-row"><span>2★</span><div class="bar-track"><div class="bar-fill" style="width:5%"></div></div><span>5%</span></div>
+        <div class="bar-row"><span>1★</span><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div><span>3%</span></div>
+      </div>
+      <button class="btn-primary" id="writeReviewBtn">WRITE A REVIEW</button>
+    </div>
+
+    <!-- Review Form -->
+    <div class="review-form-wrap hidden" id="reviewForm">
+      <h3 class="form-title">// YOUR REVIEW</h3>
+      <div class="form-group">
+        <label>YOUR NAME</label>
+        <input type="text" class="form-input" id="reviewName" placeholder="AgentX#1234" />
+      </div>
+      <div class="form-group">
+        <label>RATING</label>
+        <div class="star-picker" id="starPicker">
+          <span class="star-pick" data-val="1">★</span>
+          <span class="star-pick" data-val="2">★</span>
+          <span class="star-pick" data-val="3">★</span>
+          <span class="star-pick" data-val="4">★</span>
+          <span class="star-pick" data-val="5">★</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>REVIEW TITLE</label>
+        <input type="text" class="form-input" id="reviewTitle" placeholder="Short & sharp" />
+      </div>
+      <div class="form-group">
+        <label>YOUR REVIEW</label>
+        <textarea class="form-input form-textarea" id="reviewBody" placeholder="Tell us how it performed in the field..."></textarea>
+      </div>
+      <div class="form-actions">
+        <button class="btn-primary" id="submitReviewBtn">SUBMIT REVIEW</button>
+        <button class="btn-ghost" id="cancelReviewBtn">CANCEL</button>
+      </div>
+    </div>
+
+    <!-- Review Cards -->
+    <div class="reviews-grid" id="reviewsGrid">
+      <!-- Injected by JS -->
+    </div>
+
+    <button class="btn-ghost load-more" id="loadMoreBtn">LOAD MORE REVIEWS</button>
+  </section>
+
+  <!-- RELATED ITEMS -->
+  <section class="related-section">
+    <div class="section-header">
+      <span class="section-tag">// YOU MIGHT ALSO LIKE</span>
+      <h2 class="section-title">MORE FROM THE DROP</h2>
+    </div>
+    <div class="related-grid">
+      <div class="related-card">
+        <div class="related-img">
+          <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+            <path d="M40 40 L160 40 L160 200 L40 200 Z" fill="#1a1a2e" stroke="#ff4655" stroke-width="1.5"/>
+            <path d="M40 40 L40 200 L70 200 L70 100 L40 40" fill="#16213e" stroke="#ff4655" stroke-width="1"/>
+            <rect x="60" y="60" width="80" height="10" rx="2" fill="#ff4655" opacity="0.7"/>
+            <text x="100" y="68" text-anchor="middle" font-size="6" fill="white" font-family="Bebas Neue">CARGO PANTS</text>
+            <rect x="50" y="90" width="40" height="30" rx="2" fill="none" stroke="#ff4655" stroke-width="1"/>
+            <rect x="110" y="90" width="40" height="30" rx="2" fill="none" stroke="#ff4655" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="related-info">
+          <span class="related-cat">BOTTOMS</span>
+          <h4>CARGO OPS PANTS</h4>
+          <div class="related-price">$89.99</div>
+          <button class="btn-ghost btn-sm">ADD TO CART</button>
+        </div>
+      </div>
